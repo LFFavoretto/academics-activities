@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+*.user
+
+# C# build
+bin/
+obj/
+
+# Python
+__pycache__/
+*.pyc

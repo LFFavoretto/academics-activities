@@ -42,7 +42,7 @@ class Playlist:
             if musica.get_musica().lower() == nome.lower():
                 self.__lista_musica.remove(musica)
                 return True
-            return False
+        return False
 
     def listar_musicas(self):
         for item in self.__lista_musica:

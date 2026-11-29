@@ -8,7 +8,6 @@ Most of the code is written in Portuguese, including variable names and console 
 ## Covered Topics
 -  Lists
 - Dictionaries
-- Sorting algorithms
 - Problem-solving and logic
 - Classic algorithms (e.g., Fibonacci, ranking systems)
 
